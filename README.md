@@ -8,7 +8,8 @@ CareFlow AI is a hospital management system that helps organize patient queues, 
 
 - Patient triage and priority handling
 - Doctor and laboratory dashboards
-<img width="741" height="311" alt="image" src="https://github.com/user-attachments/assets/964a7aa2-99c2-4489-a38e-91912c19838a" />
+<img width="958" height="296" alt="image" src="https://github.com/user-attachments/assets/1b468f7e-c4a1-4e35-b008-56de42032537" />
+
 
  
 - Real-time queue updates
